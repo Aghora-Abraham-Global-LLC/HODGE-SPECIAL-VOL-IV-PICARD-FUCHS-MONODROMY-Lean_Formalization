@@ -1,0 +1,16 @@
+name: Lean 4.36.0 Verification
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build-args: ""
+      - name: Verify checksums, audit, and replay kernel
+        run: |
+          sha256sum -c SHA256SUMS
+          lake build
+          lake exe hodge_vol4_audit
+          lake env leanchecker -v HodgeVol4

@@ -1,0 +1,33 @@
+{
+  "title": "Hodge-Jacobi Topology Special Series Vol. IV Grand Capstone - Lean 4.36.0 Formal Verification Archive",
+  "upload_type": "software",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Ghulam-e-Shah-e-Unmani, Arya Arunachala Ananda",
+      "affiliation": "BhutaDamaraSena R&D Labs / Aghora Abraham Global LLC",
+      "orcid": "0009-0004-5288-3949"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25120328",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25153342",
+      "relation": "isCompiledBy",
+      "scheme": "doi"
+    }
+  ],
+  "keywords": [
+    "Lean 4.36.0",
+    "Picard-Fuchs",
+    "Calabi-Yau",
+    "Gromov-Witten",
+    "Sp(4,Z)",
+    "Griffiths Transversality",
+    "Special Kahler"
+  ]
+}

@@ -1,0 +1,11 @@
+name = "HodgeVol4"
+version = "1.6.0"
+defaultTargets = ["HodgeVol4", "hodge_vol4_audit"]
+
+[[lean_lib]]
+name = "HodgeVol4"
+
+[[lean_exe]]
+name = "hodge_vol4_audit"
+root = "HodgeVol4Audit"
+supportInterpreter = true
